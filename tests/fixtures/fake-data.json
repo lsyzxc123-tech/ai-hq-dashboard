@@ -1,0 +1,39 @@
+{
+ "projects": [],
+ "repos": [],
+ "costs": [],
+ "prs": [],
+ "todos": [
+  {
+   "when": "지금",
+   "rank": "0",
+   "task": "가짜 할 일 시험용 항목",
+   "repo": "fake-repo",
+   "link": "",
+   "ref": ""
+  }
+ ],
+ "built": [],
+ "decisions": [],
+ "orders": [],
+ "roadmap": [],
+ "roadmap_dates": [],
+ "roadmap_metrics": [],
+ "actions_usage": [],
+ "units": [],
+ "costs_daily": [],
+ "runs": [],
+ "alerts": [],
+ "merged": [],
+ "tokens": [],
+ "templates": [],
+ "ledger": [],
+ "ledger_chain": [],
+ "scorecard": [],
+ "decision_token": "fake-token-not-real",
+ "__must_show": [
+  "AI 본사 상황판",
+  "오늘 할 일",
+  "승인 기다리는 PR"
+ ]
+}
