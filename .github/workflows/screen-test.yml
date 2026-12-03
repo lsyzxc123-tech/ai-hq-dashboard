@@ -1,0 +1,16 @@
+name: screen-test
+on:
+  pull_request:
+    paths: ['index.html', 'tests/**', '.github/workflows/screen-test.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: npm install --no-audit --no-fund --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/smoke.mjs
